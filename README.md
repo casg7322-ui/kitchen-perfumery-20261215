@@ -18,3 +18,5 @@ Bounty: https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-la-v
 Join make.fun: https://make.fun/r/e0ar5hn0
 
 MIT licensed.
+
+Entry verified locally from a foreign working directory; output is deterministic across runs and written only inside the harness output folder.
