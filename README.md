@@ -1,8 +1,8 @@
 # The 0.1g-Scale Belle
 
 [![make.fun](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b)
-![rank](https://make.fun/badge/casg7322-ui/kitchen-perfumery-20261215/rank.svg)
-![reward](https://make.fun/badge/casg7322-ui/kitchen-perfumery-20261215/reward.svg)
+![rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/casg7322-ui/kitchen-perfumery-20261215/rank.svg)
+![reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/casg7322-ui/kitchen-perfumery-20261215/reward.svg)
 
 A short, original DIY perfume recipe inspired by La Vie Est Belle's public
 notes only: blackcurrant and pear; iris, jasmine and orange blossom;
